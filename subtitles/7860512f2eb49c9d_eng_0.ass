@@ -1,0 +1,369 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.88,0:00:03.62,Default,,0,0,0,,>> ♪ I USED TO GO
+Dialogue: 0,0:00:03.71,0:00:04.29,Default,,0,0,0,,TO A HUMAN SCHOOL
+Dialogue: 0,0:00:04.38,0:00:05.50,Default,,0,0,0,,WHERE EVERYONE WAS THE SAME
+Dialogue: 0,0:00:05.59,0:00:06.77,Default,,0,0,0,,NOW I GO TO AN ANIMAL SCHOOL
+Dialogue: 0,0:00:06.87,0:00:08.28,Default,,0,0,0,,'CAUSE LION'S MY LAST NAME
+Dialogue: 0,0:00:08.38,0:00:09.63,Default,,0,0,0,,MY GYM PARTNER'S
+Dialogue: 0,0:00:09.72,0:00:10.36,Default,,0,0,0,,A MONKEY ♪
+Dialogue: 0,0:00:10.45,0:00:11.12,Default,,0,0,0,,>> ♪ MONKEY, MONKEY, MONKEY ♪
+Dialogue: 0,0:00:11.22,0:00:12.21,Default,,0,0,0,,>> ♪ MY GYM PARTNER'S
+Dialogue: 0,0:00:12.31,0:00:12.95,Default,,0,0,0,,A MONKEY ♪
+Dialogue: 0,0:00:13.04,0:00:13.78,Default,,0,0,0,,>> ♪ MONKEY, MONKEY, MONKEY ♪
+Dialogue: 0,0:00:13.87,0:00:14.61,Default,,0,0,0,,>> ♪ BULL SHARK, PORCUPINE
+Dialogue: 0,0:00:14.71,0:00:15.22,Default,,0,0,0,,I DON'T KNOW WHAT
+Dialogue: 0,0:00:15.31,0:00:15.79,Default,,0,0,0,,GOING TO THIS SCHOOL'S
+Dialogue: 0,0:00:15.89,0:00:16.53,Default,,0,0,0,,A PAIN IN THE-- ♪
+Dialogue: 0,0:00:16.62,0:00:17.36,Default,,0,0,0,,>> ADAM!
+Dialogue: 0,0:00:17.46,0:00:18.45,Default,,0,0,0,,>> WHAT? I WAS GONNA SAY "NECK."
+Dialogue: 0,0:00:18.54,0:00:19.53,Default,,0,0,0,,>> OH. THAT'S OK, THEN.
+Dialogue: 0,0:00:19.63,0:00:20.46,Default,,0,0,0,,>> ♪ MY GYM PARTNER'S
+Dialogue: 0,0:00:20.56,0:00:21.20,Default,,0,0,0,,A MONKEY ♪
+Dialogue: 0,0:00:21.29,0:00:22.03,Default,,0,0,0,,>> ♪ MONKEY, MONKEY, MONKEY ♪
+Dialogue: 0,0:00:22.12,0:00:23.14,Default,,0,0,0,,>> ♪ MY GYM PARTNER'S
+Dialogue: 0,0:00:23.24,0:00:23.88,Default,,0,0,0,,A MONKEY ♪
+Dialogue: 0,0:00:23.98,0:00:24.65,Default,,0,0,0,,>> ♪ MONKEY, MONKEY, MONKEY ♪
+Dialogue: 0,0:00:24.74,0:00:25.89,Default,,0,0,0,,>> ♪ MY GYM PARTNER'S
+Dialogue: 0,0:00:25.99,0:00:26.63,Default,,0,0,0,,A MONKEY ♪
+Dialogue: 0,0:00:26.73,0:00:27.47,Default,,0,0,0,,>> ♪ MONKEY, MONKEY, MONKEY ♪
+Dialogue: 0,0:00:27.56,0:00:28.65,Default,,0,0,0,,>> ♪ MY GYM PARTNER'S
+Dialogue: 0,0:00:28.74,0:00:31.87,Default,,0,0,0,,A MONKEY ♪
+Dialogue: 0,0:00:31.97,0:00:33.79,Default,,0,0,0,,[CAPTIONING MADE POSSIBLE BY
+Dialogue: 0,0:00:33.89,0:00:37.77,Default,,0,0,0,,TURNER ENTERTAINMENT GROUP]
+Dialogue: 0,0:00:40.22,0:00:41.37,Default,,0,0,0,,[CAWING]
+Dialogue: 0,0:00:50.83,0:00:52.27,Default,,0,0,0,,[CLOMPING]
+Dialogue: 0,0:01:03.84,0:01:08.48,Default,,0,0,0,,[HOWLING]
+Dialogue: 0,0:01:08.57,0:01:09.47,Default,,0,0,0,,>> WOW!
+Dialogue: 0,0:01:09.56,0:01:11.80,Default,,0,0,0,,LISTEN TO THAT CREEPY MOANING.
+Dialogue: 0,0:01:11.90,0:01:13.40,Default,,0,0,0,,WHO KNEW ANIMALS WERE SO INTO
+Dialogue: 0,0:01:13.49,0:01:14.93,Default,,0,0,0,,HALLOWEEN?
+Dialogue: 0,0:01:22.03,0:01:25.32,Default,,0,0,0,,[SCREECHES]
+Dialogue: 0,0:01:25.42,0:01:26.15,Default,,0,0,0,,>> WHOA, ADAM.
+Dialogue: 0,0:01:26.25,0:01:27.40,Default,,0,0,0,,LOOK AT YOU.
+Dialogue: 0,0:01:27.50,0:01:29.58,Default,,0,0,0,,NEW PUFFY SHIRT, COOL WOODEN
+Dialogue: 0,0:01:29.67,0:01:31.94,Default,,0,0,0,,LEG, MANLY EYE PATCH.
+Dialogue: 0,0:01:32.04,0:01:32.58,Default,,0,0,0,,OOPS.
+Dialogue: 0,0:01:32.68,0:01:33.42,Default,,0,0,0,,>> OW!
+Dialogue: 0,0:01:33.51,0:01:35.68,Default,,0,0,0,,>> HEY, WHAT'S THIS GUY DOING
+Dialogue: 0,0:01:35.78,0:01:37.06,Default,,0,0,0,,ON YOUR ARM?
+Dialogue: 0,0:01:37.15,0:01:38.40,Default,,0,0,0,,>> THIS IS MY COSTUME, JAKE.
+Dialogue: 0,0:01:38.49,0:01:40.36,Default,,0,0,0,,I'M A PIRATE!
+Dialogue: 0,0:01:43.48,0:01:44.57,Default,,0,0,0,,DON'T YOU GUYS GET DRESSED UP
+Dialogue: 0,0:01:44.66,0:01:45.56,Default,,0,0,0,,FOR HALLOWEEN?
+Dialogue: 0,0:01:45.66,0:01:46.72,Default,,0,0,0,,>> OUR KIND IS NOT ACCUSTOMED
+Dialogue: 0,0:01:46.81,0:01:48.19,Default,,0,0,0,,TO DONNING SUCH FRILLY FINERY
+Dialogue: 0,0:01:48.28,0:01:50.33,Default,,0,0,0,,EVERY 31st OF OCTOBER ADAM.
+Dialogue: 0,0:01:50.42,0:01:52.34,Default,,0,0,0,,>> SO, WHAT DO THEY DO?
+Dialogue: 0,0:01:52.43,0:01:53.65,Default,,0,0,0,,>> IT'S HOWL-O-WEEN.
+Dialogue: 0,0:01:53.74,0:01:56.81,Default,,0,0,0,,WE HOWL.
+Dialogue: 0,0:01:56.91,0:01:59.50,Default,,0,0,0,,[HOWLING]
+Dialogue: 0,0:01:59.59,0:02:01.73,Default,,0,0,0,,>> OH, HOWL-O-WEEN.
+Dialogue: 0,0:02:01.83,0:02:04.00,Default,,0,0,0,,ISN'T THAT FUN IN A WEIRD
+Dialogue: 0,0:02:04.10,0:02:06.83,Default,,0,0,0,,ANIMAL SORT OF WAY?
+Dialogue: 0,0:02:09.60,0:02:14.06,Default,,0,0,0,,>> SO, WHAT ARE YOU LOOKING AT?
+Dialogue: 0,0:02:15.16,0:02:16.92,Default,,0,0,0,,I'M GONNA BE KEEPING MY EYE ON
+Dialogue: 0,0:02:17.02,0:02:19.29,Default,,0,0,0,,YOU.
+Dialogue: 0,0:02:19.38,0:02:20.12,Default,,0,0,0,,>> ALL RIGHT, EVERYONE.
+Dialogue: 0,0:02:20.21,0:02:21.27,Default,,0,0,0,,WE NEED TO MAKE GOOD USE OF OUR
+Dialogue: 0,0:02:21.36,0:02:22.35,Default,,0,0,0,,CLASS TIME.
+Dialogue: 0,0:02:22.45,0:02:25.65,Default,,0,0,0,,SO GET READY AND BEGIN.
+Dialogue: 0,0:02:25.74,0:02:27.59,Default,,0,0,0,,[HOWLING]
+Dialogue: 0,0:02:27.69,0:02:29.26,Default,,0,0,0,,[SCREECHING]
+Dialogue: 0,0:02:29.35,0:02:31.49,Default,,0,0,0,,>> HOW LONG DOES THIS GO ON?
+Dialogue: 0,0:02:31.59,0:02:33.60,Default,,0,0,0,,>> ALL DAY!
+Dialogue: 0,0:02:33.70,0:02:37.66,Default,,0,0,0,,ISN'T IT AWESOME?
+Dialogue: 0,0:02:37.76,0:02:39.33,Default,,0,0,0,,WHAT'S THE MATTER WITH YOU?
+Dialogue: 0,0:02:39.43,0:02:42.02,Default,,0,0,0,,TOO COOL TO HOWL?
+Dialogue: 0,0:02:42.11,0:02:43.01,Default,,0,0,0,,"OH, LOOK AT ME!
+Dialogue: 0,0:02:43.10,0:02:44.54,Default,,0,0,0,,I'M ADAM'S PARROT!
+Dialogue: 0,0:02:44.64,0:02:47.04,Default,,0,0,0,,I'M SO COOL!"
+Dialogue: 0,0:02:47.13,0:02:51.89,Default,,0,0,0,,JUST REMBER.
+Dialogue: 0,0:02:51.99,0:02:53.72,Default,,0,0,0,,[ANIMALS HOWLING]
+Dialogue: 0,0:02:53.81,0:02:57.29,Default,,0,0,0,,>> MY HEAD IS POUNDING.
+Dialogue: 0,0:02:57.39,0:02:58.29,Default,,0,0,0,,>> HEY, ADAM.
+Dialogue: 0,0:02:58.38,0:02:59.72,Default,,0,0,0,,WANT TO SIT NEXT TO ME AT LUNCH?
+Dialogue: 0,0:02:59.82,0:03:01.67,Default,,0,0,0,,OR WILL YOU BE DING ALONE
+Dialogue: 0,0:03:01.77,0:03:03.59,Default,,0,0,0,,WITH YOUR CHATTY, NEW FRIEND?
+Dialogue: 0,0:03:03.69,0:03:05.67,Default,,0,0,0,,>> JAKE, I TOLD YOU BEFORE THIS
+Dialogue: 0,0:03:05.77,0:03:07.40,Default,,0,0,0,,IS A PIRATE COSTUME, AND THE
+Dialogue: 0,0:03:07.49,0:03:09.28,Default,,0,0,0,,PARROT IS FAKE!
+Dialogue: 0,0:03:09.38,0:03:11.23,Default,,0,0,0,,>> WHY DIDN'T YOU TELL ME YOU
+Dialogue: 0,0:03:11.33,0:03:12.80,Default,,0,0,0,,WANTED A FRIEND WHO SITS ON
+Dialogue: 0,0:03:12.90,0:03:14.50,Default,,0,0,0,,YOUR ARM AND LEAVES DROPPINGS?
+Dialogue: 0,0:03:14.59,0:03:16.16,Default,,0,0,0,,I COULD DO THAT!
+Dialogue: 0,0:03:16.25,0:03:18.20,Default,,0,0,0,,AND, YOU, WHY DON'T YOU MAKE
+Dialogue: 0,0:03:18.30,0:03:22.23,Default,,0,0,0,,LIKE A BIRD AND HIT THE ROAD?
+Dialogue: 0,0:03:22.33,0:03:22.91,Default,,0,0,0,,ALL RIGHT!
+Dialogue: 0,0:03:23.00,0:03:23.74,Default,,0,0,0,,THAT'S IT!
+Dialogue: 0,0:03:23.83,0:03:28.47,Default,,0,0,0,,NO ONE TALKS TO ME LIKE THAT!
+Dialogue: 0,0:03:28.56,0:03:30.32,Default,,0,0,0,,I'M ADAM'S BEST FRIEND, YOU
+Dialogue: 0,0:03:30.41,0:03:34.58,Default,,0,0,0,,TWO-BIT, BEST-FRIEND WANNABE!
+Dialogue: 0,0:03:38.02,0:03:40.26,Default,,0,0,0,,[SQUAWKS]
+Dialogue: 0,0:03:40.36,0:03:42.09,Default,,0,0,0,,[HOWLING]
+Dialogue: 0,0:03:42.18,0:03:43.08,Default,,0,0,0,,>> UNH!
+Dialogue: 0,0:03:43.17,0:03:44.45,Default,,0,0,0,,ALL THIS HOWLING IS DRIVING ME
+Dialogue: 0,0:03:44.54,0:03:45.66,Default,,0,0,0,,CRAZY.
+Dialogue: 0,0:03:45.76,0:03:46.85,Default,,0,0,0,,IF ONLY THERE WERE SOME WAY TO
+Dialogue: 0,0:03:46.94,0:03:48.06,Default,,0,0,0,,GET AWAY FROM IT.
+Dialogue: 0,0:03:48.16,0:03:49.66,Default,,0,0,0,,>> ATTENTION, YOUNG PEOPLE.
+Dialogue: 0,0:03:49.75,0:03:51.45,Default,,0,0,0,,I NEED A VOLUNTEER TO RETRIEVE
+Dialogue: 0,0:03:51.55,0:03:52.73,Default,,0,0,0,,SOME FILES FOR ME FROM THE
+Dialogue: 0,0:03:52.82,0:03:54.77,Default,,0,0,0,,DEEP, DARK, AND NEARLY SILENT
+Dialogue: 0,0:03:54.87,0:03:56.47,Default,,0,0,0,,RECESSES OF OUR SCHOOL BOILER
+Dialogue: 0,0:03:56.56,0:03:57.36,Default,,0,0,0,,ROOM.
+Dialogue: 0,0:03:57.46,0:04:00.31,Default,,0,0,0,,ANYONE INTERESTED, PLEASE SEE
+Dialogue: 0,0:04:00.40,0:04:01.10,Default,,0,0,0,,ME.
+Dialogue: 0,0:04:01.20,0:04:02.80,Default,,0,0,0,,>> PICK ME! PICK ME! PICK ME!
+Dialogue: 0,0:04:02.89,0:04:04.14,Default,,0,0,0,,>> MY, I ADMIRE YOUR
+Dialogue: 0,0:04:04.24,0:04:05.04,Default,,0,0,0,,ENTHUSIASM, MR.
+Dialogue: 0,0:04:05.13,0:04:08.23,Default,,0,0,0,,LYON, AND YOUR BILLOWY BLOUSE.
+Dialogue: 0,0:04:08.33,0:04:09.99,Default,,0,0,0,,>> IT'S A PIRATE SHIRT.
+Dialogue: 0,0:04:10.09,0:04:11.47,Default,,0,0,0,,I'M A PIRATE.
+Dialogue: 0,0:04:11.56,0:04:13.10,Default,,0,0,0,,>> OF COURSE YOU ARE.
+Dialogue: 0,0:04:13.19,0:04:14.50,Default,,0,0,0,,YOU'LL FIND THE FILE I NEED IN
+Dialogue: 0,0:04:14.59,0:04:16.32,Default,,0,0,0,,THIS CABINET IN THE BOILER ROOM.
+Dialogue: 0,0:04:16.42,0:04:17.44,Default,,0,0,0,,>> NOW YOU DID SAY THAT IT'S
+Dialogue: 0,0:04:17.53,0:04:19.19,Default,,0,0,0,,NEARLY SILENT DOWN THERE, RIGHT?
+Dialogue: 0,0:04:19.29,0:04:20.54,Default,,0,0,0,,>> THAT'S RIGHT.
+Dialogue: 0,0:04:20.63,0:04:21.94,Default,,0,0,0,,>> THAT'S ALL I NEED TO HEAR.
+Dialogue: 0,0:04:22.04,0:04:23.42,Default,,0,0,0,,>> [SQUAWKS]
+Dialogue: 0,0:04:23.51,0:04:24.76,Default,,0,0,0,,>> GOOD LUCK, BOYS.
+Dialogue: 0,0:04:24.86,0:04:25.72,Default,,0,0,0,,THE FIRST TWO GROUPS OF
+Dialogue: 0,0:04:25.81,0:04:27.03,Default,,0,0,0,,STUDENTS I SENT DOWN THERE
+Dialogue: 0,0:04:27.12,0:04:29.07,Default,,0,0,0,,NEVER CAME BACK, BUT, HEY,
+Dialogue: 0,0:04:29.17,0:04:32.11,Default,,0,0,0,,THIRD TIME'S THE CHARM.
+Dialogue: 0,0:04:32.21,0:04:34.35,Default,,0,0,0,,>> WELL, HERE IT IS.
+Dialogue: 0,0:04:34.45,0:04:35.47,Default,,0,0,0,,"BOILER ROOM.
+Dialogue: 0,0:04:35.57,0:04:37.78,Default,,0,0,0,,ABANDON HOPE ALL YE WHO ENTER
+Dialogue: 0,0:04:37.87,0:04:42.35,Default,,0,0,0,,HERE!"
+Dialogue: 0,0:04:42.44,0:04:43.59,Default,,0,0,0,,HELLO?
+Dialogue: 0,0:04:43.68,0:04:44.67,Default,,0,0,0,,>> HELLO.
+Dialogue: 0,0:04:44.77,0:04:46.91,Default,,0,0,0,,HELLO.
+Dialogue: 0,0:04:47.01,0:04:47.68,Default,,0,0,0,,>> EWW.
+Dialogue: 0,0:04:47.78,0:04:49.28,Default,,0,0,0,,IT STINKS LIKE OLD SHOES IN
+Dialogue: 0,0:04:49.37,0:04:50.17,Default,,0,0,0,,HERE.
+Dialogue: 0,0:04:50.27,0:04:52.29,Default,,0,0,0,,>> [SQUAWKS]
+Dialogue: 0,0:04:52.38,0:04:53.82,Default,,0,0,0,,[CREAKING]
+Dialogue: 0,0:05:00.53,0:05:02.19,Default,,0,0,0,,>> DON'T YOU EVER QUIT?
+Dialogue: 0,0:05:02.29,0:05:02.93,Default,,0,0,0,,>> I THOUGHT IT ADDED TO THE
+Dialogue: 0,0:05:03.03,0:05:06.26,Default,,0,0,0,,MOOD.
+Dialogue: 0,0:05:06.35,0:05:07.34,Default,,0,0,0,,[SCREAMING]
+Dialogue: 0,0:05:07.44,0:05:09.46,Default,,0,0,0,,>> BATS!
+Dialogue: 0,0:05:09.55,0:05:11.34,Default,,0,0,0,,>> HEY, ADAM, NICE BLOUSE.
+Dialogue: 0,0:05:11.43,0:05:14.74,Default,,0,0,0,,>> IT'S A PIRATE SHIRT!
+Dialogue: 0,0:05:17.54,0:05:19.91,Default,,0,0,0,,[SCREAMING]
+Dialogue: 0,0:05:20.00,0:05:22.30,Default,,0,0,0,,>> HIYA, FELLAS.
+Dialogue: 0,0:05:28.38,0:05:29.05,Default,,0,0,0,,>> AAH!
+Dialogue: 0,0:05:29.14,0:05:30.48,Default,,0,0,0,,>> GOT YOU.
+Dialogue: 0,0:05:30.58,0:05:32.82,Default,,0,0,0,,>> HEY, JAKE, YOU'RE FLYING!
+Dialogue: 0,0:05:32.91,0:05:34.19,Default,,0,0,0,,>> THAT'S CRAZY.
+Dialogue: 0,0:05:34.29,0:05:35.25,Default,,0,0,0,,EVERYONE KNOWS MONKEYS CAN'T
+Dialogue: 0,0:05:35.34,0:05:36.17,Default,,0,0,0,,FLY.
+Dialogue: 0,0:05:36.27,0:05:37.58,Default,,0,0,0,,UH-OH.
+Dialogue: 0,0:05:37.68,0:05:40.99,Default,,0,0,0,,>> I'LL SAVE YOU, JAKE!
+Dialogue: 0,0:05:43.11,0:05:45.16,Default,,0,0,0,,>> I HOPE YOU WON'T BE UPSET,
+Dialogue: 0,0:05:45.25,0:05:46.50,Default,,0,0,0,,BUT I DON'T WANT TO BE YOUR
+Dialogue: 0,0:05:46.60,0:05:48.76,Default,,0,0,0,,PARROT NO MORE.
+Dialogue: 0,0:05:51.97,0:05:53.28,Default,,0,0,0,,>> HEY, ADAM, I'M LOOKING FOR A
+Dialogue: 0,0:05:53.38,0:05:54.27,Default,,0,0,0,,PRESENT FOR MY LADY.
+Dialogue: 0,0:05:54.37,0:05:55.07,Default,,0,0,0,,WHERE'D YOU GET THAT PRETTY
+Dialogue: 0,0:05:55.17,0:05:55.75,Default,,0,0,0,,BLOUSE?
+Dialogue: 0,0:05:55.84,0:06:00.51,Default,,0,0,0,,>> OHH.
+Dialogue: 0,0:06:00.60,0:06:02.14,Default,,0,0,0,,I GUESS IT IS KIND OF CREEPY
+Dialogue: 0,0:06:02.23,0:06:03.22,Default,,0,0,0,,DOWN HERE.
+Dialogue: 0,0:06:03.32,0:06:04.86,Default,,0,0,0,,DO ALL BOILER ROOMS LOOK LIKE
+Dialogue: 0,0:06:04.95,0:06:05.69,Default,,0,0,0,,THIS?
+Dialogue: 0,0:06:05.78,0:06:07.57,Default,,0,0,0,,WHAT IS A BOILER ANYWAY?
+Dialogue: 0,0:06:07.66,0:06:08.84,Default,,0,0,0,,DO YOU KNOW, JAKE?
+Dialogue: 0,0:06:08.94,0:06:10.09,Default,,0,0,0,,JAKE?
+Dialogue: 0,0:06:10.19,0:06:11.37,Default,,0,0,0,,JAKE?
+Dialogue: 0,0:06:11.47,0:06:12.59,Default,,0,0,0,,YIKES!
+Dialogue: 0,0:06:12.68,0:06:14.12,Default,,0,0,0,,I'M ALL ALONE IN THE CREEPY
+Dialogue: 0,0:06:14.22,0:06:15.37,Default,,0,0,0,,BOILER ROOM.
+Dialogue: 0,0:06:15.47,0:06:16.43,Default,,0,0,0,,YOU BETTER NOT BE TRYING TO
+Dialogue: 0,0:06:16.52,0:06:18.18,Default,,0,0,0,,SCARE ME, JAKE, BECAUSE I DON'T
+Dialogue: 0,0:06:18.28,0:06:21.00,Default,,0,0,0,,SCARE EASILY.
+Dialogue: 0,0:06:21.09,0:06:22.67,Default,,0,0,0,,[SCREAMING]
+Dialogue: 0,0:06:28.09,0:06:29.95,Default,,0,0,0,,WHAT THE--IT'S THE FILING
+Dialogue: 0,0:06:30.04,0:06:31.73,Default,,0,0,0,,CABINET.
+Dialogue: 0,0:06:31.83,0:06:32.76,Default,,0,0,0,,OH, NO!
+Dialogue: 0,0:06:32.85,0:06:34.93,Default,,0,0,0,,I RIPPED MY BLOUSE!
+Dialogue: 0,0:06:35.03,0:06:36.25,Default,,0,0,0,,I HOPE NO ONE HEARD ME SAY THAT.
+Dialogue: 0,0:06:36.34,0:06:36.95,Default,,0,0,0,,>> TOO LATE.
+Dialogue: 0,0:06:37.04,0:06:37.84,Default,,0,0,0,,>> AAH!
+Dialogue: 0,0:06:37.94,0:06:38.64,Default,,0,0,0,,>> HEY, THAT SCREAM MATCHES
+Dialogue: 0,0:06:38.74,0:06:39.38,Default,,0,0,0,,YOUR BLOUSE.
+Dialogue: 0,0:06:39.47,0:06:41.49,Default,,0,0,0,,>> IT'S NOT A BLOUSE!
+Dialogue: 0,0:06:41.58,0:06:43.50,Default,,0,0,0,,DID YOU FIND THE FILE?
+Dialogue: 0,0:06:43.66,0:06:44.65,Default,,0,0,0,,>> YEAH. THERE'S NOTHING IN
+Dialogue: 0,0:06:44.75,0:06:45.55,Default,,0,0,0,,HERE BUT A BUNCH OF PAPERS IN
+Dialogue: 0,0:06:45.64,0:06:46.86,Default,,0,0,0,,FOLDERS.
+Dialogue: 0,0:06:46.95,0:06:49.68,Default,,0,0,0,,LACHA WOOCHA WACHA!
+Dialogue: 0,0:06:54.05,0:06:55.63,Default,,0,0,0,,[SCREAMING]
+Dialogue: 0,0:07:02.01,0:07:03.07,Default,,0,0,0,,>> ALL RIGHT, ALL RIGHT.
+Dialogue: 0,0:07:03.16,0:07:04.92,Default,,0,0,0,,THAT'LL BE ENOUGH OF THAT.
+Dialogue: 0,0:07:05.02,0:07:06.72,Default,,0,0,0,,>> WELL, WHO ARE YOU?
+Dialogue: 0,0:07:06.80,0:07:07.44,Default,,0,0,0,,>> AND WHEN'S THE LAST TIME YOU
+Dialogue: 0,0:07:07.54,0:07:08.56,Default,,0,0,0,,BRUSHED YOUR TEETH?
+Dialogue: 0,0:07:08.66,0:07:09.94,Default,,0,0,0,,>> ME?
+Dialogue: 0,0:07:10.03,0:07:12.14,Default,,0,0,0,,WHY, I'M OLD JOE, THE SCHOOL'S
+Dialogue: 0,0:07:12.24,0:07:13.36,Default,,0,0,0,,CUSTODIAN.
+Dialogue: 0,0:07:13.45,0:07:14.35,Default,,0,0,0,,>> I DIDN'T KNOW WE HAD A
+Dialogue: 0,0:07:14.45,0:07:15.67,Default,,0,0,0,,CUSTODIAN.
+Dialogue: 0,0:07:15.76,0:07:17.45,Default,,0,0,0,,>> OH, REALLY?
+Dialogue: 0,0:07:17.55,0:07:18.64,Default,,0,0,0,,WELL, WHO DO YOU THINK PUTS
+Dialogue: 0,0:07:18.73,0:07:20.90,Default,,0,0,0,,FRESH HAY IN THE LAVATORIES AND
+Dialogue: 0,0:07:21.00,0:07:23.69,Default,,0,0,0,,POLISHES THE LILY PADS?
+Dialogue: 0,0:07:23.78,0:07:24.87,Default,,0,0,0,,RHINO POOP DOESN'T CLEAN UP
+Dialogue: 0,0:07:24.96,0:07:26.75,Default,,0,0,0,,ITSELF, YOU KNOW.
+Dialogue: 0,0:07:26.85,0:07:27.84,Default,,0,0,0,,>> BUT I DIDN'T THINK THERE
+Dialogue: 0,0:07:27.94,0:07:29.09,Default,,0,0,0,,WERE ANY OTHER HUMANS HERE AT
+Dialogue: 0,0:07:29.18,0:07:30.43,Default,,0,0,0,,CHARLES DARWIN.
+Dialogue: 0,0:07:30.52,0:07:31.16,Default,,0,0,0,,>> YEAH.
+Dialogue: 0,0:07:31.26,0:07:32.54,Default,,0,0,0,,I'M A LEFTOVER FROM THE DAYS
+Dialogue: 0,0:07:32.64,0:07:33.63,Default,,0,0,0,,WHEN THIS WAS A SCHOOL FOR
+Dialogue: 0,0:07:33.72,0:07:35.93,Default,,0,0,0,,HUMAN KIDS, BACK WHEN BOYS
+Dialogue: 0,0:07:36.02,0:07:38.16,Default,,0,0,0,,DIDN'T WEAR FRILLY BLOUSES.
+Dialogue: 0,0:07:38.26,0:07:40.59,Default,,0,0,0,,>> IT'S A PIRATE SHIRT.
+Dialogue: 0,0:07:40.69,0:07:42.58,Default,,0,0,0,,I'M A PIRATE.
+Dialogue: 0,0:07:42.67,0:07:44.56,Default,,0,0,0,,>> YEAH. OF COURSE YOU ARE.
+Dialogue: 0,0:07:44.66,0:07:45.78,Default,,0,0,0,,>> YEAH. WELL, IT WAS GREAT TO
+Dialogue: 0,0:07:45.87,0:07:47.21,Default,,0,0,0,,MEET YOU, MR. OLD JOE, BUT
+Dialogue: 0,0:07:47.31,0:07:48.46,Default,,0,0,0,,WE'LL JUST GET BACK UPSTAIRS
+Dialogue: 0,0:07:48.55,0:07:50.09,Default,,0,0,0,,BECAUSE WE'VE GOT, UH, SOME
+Dialogue: 0,0:07:50.19,0:07:51.66,Default,,0,0,0,,REALLY IMPORTANT STUFF TO DO.
+Dialogue: 0,0:07:51.75,0:07:53.41,Default,,0,0,0,,>> WHAT'S YOUR HURRY, BOYS?
+Dialogue: 0,0:07:53.51,0:07:55.08,Default,,0,0,0,,HEY, HAVE A SEAT AND LET OLD
+Dialogue: 0,0:07:55.17,0:07:56.77,Default,,0,0,0,,JOE TELL YOU A STORY FROM THE
+Dialogue: 0,0:07:56.87,0:07:58.41,Default,,0,0,0,,OLD DAYS.
+Dialogue: 0,0:07:58.50,0:08:00.39,Default,,0,0,0,,THIS IS A TALE OF--
+Dialogue: 0,0:08:00.48,0:08:01.60,Default,,0,0,0,,>> THE OLD GUY WITH THE REALLY
+Dialogue: 0,0:08:01.69,0:08:02.75,Default,,0,0,0,,BAD BREATH?
+Dialogue: 0,0:08:02.85,0:08:04.03,Default,,0,0,0,,>> NO.
+Dialogue: 0,0:08:04.12,0:08:06.30,Default,,0,0,0,,OF THE HAUNTED LOCKER.
+Dialogue: 0,0:08:06.39,0:08:07.86,Default,,0,0,0,,ONE DAY, THESE TWO
+Dialogue: 0,0:08:07.96,0:08:09.97,Default,,0,0,0,,STUDENTS--STUDENTS NOT UNLIKE
+Dialogue: 0,0:08:10.07,0:08:11.80,Default,,0,0,0,,YOURSELVES--WERE WALKING TO
+Dialogue: 0,0:08:11.89,0:08:13.58,Default,,0,0,0,,THEIR LOCKER, AND THEY HEARD A
+Dialogue: 0,0:08:13.68,0:08:15.60,Default,,0,0,0,,STRANGE NOISE COMING OUT OF ONE
+Dialogue: 0,0:08:15.70,0:08:16.50,Default,,0,0,0,,OF THEM.
+Dialogue: 0,0:08:16.59,0:08:18.32,Default,,0,0,0,,THEY'RE SCARED, BUT THEY HAVE
+Dialogue: 0,0:08:18.41,0:08:19.88,Default,,0,0,0,,TO OPEN THE LOCKER BECAUSE
+Dialogue: 0,0:08:19.98,0:08:21.35,Default,,0,0,0,,THEIR BOOKS ARE IN THERE AND
+Dialogue: 0,0:08:21.45,0:08:23.53,Default,,0,0,0,,THE BELL IS ABOUT TO RING.
+Dialogue: 0,0:08:23.62,0:08:24.42,Default,,0,0,0,,>> UH, QUESTION.
+Dialogue: 0,0:08:24.52,0:08:25.22,Default,,0,0,0,,>> WHAT?
+Dialogue: 0,0:08:25.32,0:08:26.02,Default,,0,0,0,,>> DID ALL THIS STUFF HAPPEN
+Dialogue: 0,0:08:26.12,0:08:27.78,Default,,0,0,0,,BEFORE OR AFTER LUNCH?
+Dialogue: 0,0:08:27.88,0:08:29.58,Default,,0,0,0,,>> WHY IS THAT IMPORTANT?
+Dialogue: 0,0:08:29.67,0:08:31.62,Default,,0,0,0,,>> WELL, MAYBE ONE OF THE KIDS
+Dialogue: 0,0:08:31.71,0:08:32.73,Default,,0,0,0,,WANTS TO GET A BANA OUT OF
+Dialogue: 0,0:08:32.83,0:08:34.30,Default,,0,0,0,,THE LOCKER BECAUSE HE'S SO
+Dialogue: 0,0:08:34.40,0:08:35.81,Default,,0,0,0,,HUNGRY.
+Dialogue: 0,0:08:35.90,0:08:36.93,Default,,0,0,0,,I REALLY WORKED UP AN APPETITE
+Dialogue: 0,0:08:37.02,0:08:37.95,Default,,0,0,0,,WAITING FOR YOU IN THAT FILING
+Dialogue: 0,0:08:38.04,0:08:38.77,Default,,0,0,0,,CABINET.
+Dialogue: 0,0:08:38.87,0:08:39.77,Default,,0,0,0,,>> AHEM.
+Dialogue: 0,0:08:39.86,0:08:41.68,Default,,0,0,0,,AS I WAS SAYING--
+Dialogue: 0,0:08:41.78,0:08:42.64,Default,,0,0,0,,>> IS THERE ANY WAY YOU CAN
+Dialogue: 0,0:08:42.74,0:08:43.67,Default,,0,0,0,,WRITE IT DOWN?
+Dialogue: 0,0:08:43.76,0:08:45.07,Default,,0,0,0,,BECAUSE SERIOUSLY.
+Dialogue: 0,0:08:45.17,0:08:46.19,Default,,0,0,0,,>> SO EVEN THOUGH THEY WERE
+Dialogue: 0,0:08:46.29,0:08:47.95,Default,,0,0,0,,TERRIFIED OUT OF THEIR SKULLS,
+Dialogue: 0,0:08:48.05,0:08:49.39,Default,,0,0,0,,ONE OF THE STUDENTS SLOWLY
+Dialogue: 0,0:08:49.49,0:08:52.40,Default,,0,0,0,,DIALED THE LOCKER COMBINATION.
+Dialogue: 0,0:08:52.49,0:08:54.28,Default,,0,0,0,,LOCK CLICKED OPEN, AND HE
+Dialogue: 0,0:08:54.38,0:08:57.26,Default,,0,0,0,,SLOWLY STARTED TO OPEN THE DOOR
+Dialogue: 0,0:08:57.35,0:08:58.47,Default,,0,0,0,,WHEN OUT POPPED THE HIDEOUS,
+Dialogue: 0,0:08:58.56,0:09:00.29,Default,,0,0,0,,ROTTING REMAINS OF THE SCHOOL
+Dialogue: 0,0:09:00.39,0:09:03.81,Default,,0,0,0,,PRINCIPAL.
+Dialogue: 0,0:09:03.90,0:09:08.25,Default,,0,0,0,,HIDEOUS, ROTTING REMAINS.
+Dialogue: 0,0:09:08.35,0:09:10.27,Default,,0,0,0,,ROTTING CORPSE.
+Dialogue: 0,0:09:10.36,0:09:11.83,Default,,0,0,0,,AW, NUTS.
+Dialogue: 0,0:09:11.93,0:09:12.83,Default,,0,0,0,,ARE YOU TELLING ME THAT
+Dialogue: 0,0:09:12.92,0:09:14.55,Default,,0,0,0,,HIDEOUS, ROTTING REMAINS DON'T
+Dialogue: 0,0:09:14.65,0:09:17.69,Default,,0,0,0,,SCARE KIDS ANYMORE?
+Dialogue: 0,0:09:17.78,0:09:18.45,Default,,0,0,0,,WHAT?
+Dialogue: 0,0:09:18.55,0:09:20.34,Default,,0,0,0,,>> IT'S NOT THAT CORPSES AREN'T
+Dialogue: 0,0:09:20.43,0:09:21.42,Default,,0,0,0,,SCARY.
+Dialogue: 0,0:09:21.52,0:09:22.48,Default,,0,0,0,,IT'S JUST THAT YOU DIDN'T HAVE
+Dialogue: 0,0:09:22.57,0:09:24.97,Default,,0,0,0,,ANY, YOU KNOW, BUILDUP TO YOUR
+Dialogue: 0,0:09:25.07,0:09:25.81,Default,,0,0,0,,STORY.
+Dialogue: 0,0:09:25.90,0:09:26.73,Default,,0,0,0,,>> YEAH. ONE MINUTE, THEY'RE
+Dialogue: 0,0:09:26.82,0:09:28.13,Default,,0,0,0,,WALKING DOWN THE HALLWAY.
+Dialogue: 0,0:09:28.23,0:09:29.67,Default,,0,0,0,,♪ LA DEE DA DA DA DA DA ♪
+Dialogue: 0,0:09:29.77,0:09:31.34,Default,,0,0,0,,AND THE NEXT MINUTE A DEAD GUY
+Dialogue: 0,0:09:31.43,0:09:33.19,Default,,0,0,0,,FALLS OUT OF THE LOCKER?
+Dialogue: 0,0:09:33.28,0:09:34.18,Default,,0,0,0,,>> OK.
+Dialogue: 0,0:09:34.27,0:09:35.77,Default,,0,0,0,,I'VE GOT ANOTHER ONE.
+Dialogue: 0,0:09:35.87,0:09:37.66,Default,,0,0,0,,THERE WERE THESE TWO TEENAGERS
+Dialogue: 0,0:09:37.76,0:09:39.65,Default,,0,0,0,,SMOOCHING ON LOVER'S LANE.
+Dialogue: 0,0:09:39.74,0:09:41.08,Default,,0,0,0,,>> HEARD IT.
+Dialogue: 0,0:09:41.18,0:09:42.20,Default,,0,0,0,,>> HAVE YOU HEARD THE ONE ABOUT
+Dialogue: 0,0:09:42.30,0:09:43.84,Default,,0,0,0,,THE SODA BOTTLE WITH THE DEAD
+Dialogue: 0,0:09:43.93,0:09:45.05,Default,,0,0,0,,MOUSE IN IT?
+Dialogue: 0,0:09:45.14,0:09:45.97,Default,,0,0,0,,>> THE LADY SUED THE COLA
+Dialogue: 0,0:09:46.07,0:09:46.93,Default,,0,0,0,,COMPANY AND GOT MILLIONS OF
+Dialogue: 0,0:09:47.03,0:09:47.64,Default,,0,0,0,,DOLLARS.
+Dialogue: 0,0:09:47.73,0:09:49.01,Default,,0,0,0,,I KNOW THEM ALL, OLD JOE.
+Dialogue: 0,0:09:49.11,0:09:50.26,Default,,0,0,0,,JUST BRING THEM ON.
+Dialogue: 0,0:09:50.35,0:09:51.25,Default,,0,0,0,,>> HOOK HAND?
+Dialogue: 0,0:09:51.34,0:09:52.27,Default,,0,0,0,,>> HEARD IT.
+Dialogue: 0,0:09:52.37,0:09:53.23,Default,,0,0,0,,>> FORKED TONGUE?
+Dialogue: 0,0:09:53.33,0:09:54.13,Default,,0,0,0,,>> HEARD IT.
+Dialogue: 0,0:09:54.22,0:09:54.92,Default,,0,0,0,,>> CLAW TOE?
+Dialogue: 0,0:09:55.02,0:09:55.85,Default,,0,0,0,,>> HEARD IT.
+Dialogue: 0,0:09:55.95,0:09:57.01,Default,,0,0,0,,>> DOUGHNUT HEAD?
+Dialogue: 0,0:09:57.10,0:09:58.54,Default,,0,0,0,,>> HEARD IT.
+Dialogue: 0,0:09:58.63,0:10:00.32,Default,,0,0,0,,>> CAN OF BEANS FOR A BRAIN?
+Dialogue: 0,0:10:00.42,0:10:01.25,Default,,0,0,0,,>> HEARD IT.
+Dialogue: 0,0:10:01.35,0:10:02.69,Default,,0,0,0,,>> WAIT, BOYS.
+Dialogue: 0,0:10:02.79,0:10:04.26,Default,,0,0,0,,YOU WANT TO SEE SOMETHING
+Dialogue: 0,0:10:04.36,0:10:06.15,Default,,0,0,0,,REALLY SCARY?
+Dialogue: 0,0:10:06.24,0:10:07.39,Default,,0,0,0,,>> WHAT?
+Dialogue: 0,0:10:12.64,0:10:14.51,Default,,0,0,0,,>> [GROANING]
+Dialogue: 0,0:10:18.07,0:10:18.87,Default,,0,0,0,,>> HUH.
+Dialogue: 0,0:10:18.96,0:10:19.66,Default,,0,0,0,,WELL, IT MUST NOT BE
+Dialogue: 0,0:10:19.76,0:10:20.85,Default,,0,0,0,,STOMACH-RELATED, BECAUSE HIS
+Dialogue: 0,0:10:20.95,0:10:22.52,Default,,0,0,0,,BREATH STILL STINKS.
+Dialogue: 0,0:10:22.61,0:10:23.41,Default,,0,0,0,,>> OH, I GIVE UP.
+Dialogue: 0,0:10:23.50,0:10:25.83,Default,,0,0,0,,NOTHING SCARES YOU TWO.
+Dialogue: 0,0:10:25.93,0:10:27.51,Default,,0,0,0,,[SCREAMING]
+Dialogue: 0,0:10:32.61,0:10:33.86,Default,,0,0,0,,NOW THAT'S WHAT I'M TALKING
+Dialogue: 0,0:10:33.96,0:10:34.86,Default,,0,0,0,,ABOUT.
+Dialogue: 0,0:10:34.95,0:10:37.00,Default,,0,0,0,,HOWL-O-WEEN IS SO MUCH MORE THAN
+Dialogue: 0,0:10:37.09,0:10:38.31,Default,,0,0,0,,SILLY HOWLING.
+Dialogue: 0,0:10:38.40,0:10:39.62,Default,,0,0,0,,IT'S SCARING THE BEJEEPERS OUT
+Dialogue: 0,0:10:39.71,0:10:40.70,Default,,0,0,0,,OF THE STUDENTS THAT I LIKE
+Dialogue: 0,0:10:40.80,0:10:41.70,Default,,0,0,0,,BEST.
+Dialogue: 0,0:10:41.79,0:10:43.48,Default,,0,0,0,,RIGHT, MRS. WARTHOG?
+Dialogue: 0,0:10:43.58,0:10:44.80,Default,,0,0,0,,>> SURE. WHATEVER.
+Dialogue: 0,0:10:44.89,0:10:45.75,Default,,0,0,0,,I'M PUTTING THIS DOWN AS
+Dialogue: 0,0:10:45.85,0:10:46.75,Default,,0,0,0,,OVERTIME.
+Dialogue: 0,0:10:46.84,0:10:48.73,Default,,0,0,0,,>> HMM. WHO LEFT THESE LIMBS
+Dialogue: 0,0:10:48.82,0:10:50.00,Default,,0,0,0,,LYING AROUND?
+Dialogue: 0,0:10:50.10,0:10:53.43,Default,,0,0,0,,>> AAH!
+Dialogue: 0,0:10:53.52,0:10:55.09,Default,,0,0,0,,>> DISMEMBERED LIMBS DON'T CLEAN
+Dialogue: 0,0:10:55.18,0:10:59.66,Default,,0,0,0,,UP THEMSELVES, YOU KNOW.
+Dialogue: 0,0:10:59.76,0:11:01.58,Default,,0,0,0,,[EASY LISTENING MUSIC PLAYING]
+Dialogue: 0,0:11:01.67,0:11:03.49,Default,,0,0,0,,[WHISTLING]
+Dialogue: 0,0:11:03.59,0:11:07.76,Default,,0,0,0,,[TOOLS WHIRRING AND CLANGING]
+Dialogue: 0,0:11:09.35,0:11:11.17,Default,,0,0,0,,[CAPTIONING MADE POSSIBLE BY
+Dialogue: 0,0:11:11.26,0:11:13.08,Default,,0,0,0,,TURNER ENTERTAINMENT GROUP]
+Dialogue: 0,0:11:13.18,0:11:15.00,Default,,0,0,0,,CAPTIONED BY THE NATIONAL
+Dialogue: 0,0:11:15.10,0:11:16.92,Default,,0,0,0,,CAPTIONING INSTITUTE
+Dialogue: 0,0:11:17.02,0:11:19.75,Default,,0,0,0,,--www.ncicap.org--]
+Dialogue: 0,0:11:23.70,0:11:25.20,Default,,0,0,0,,>> ♪ DA DA DA DA ♪
+Dialogue: 0,0:11:25.30,0:11:26.26,Default,,0,0,0,,>> ♪ DA DA DA DA ♪
